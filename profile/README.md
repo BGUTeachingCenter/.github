@@ -1,14 +1,29 @@
-# BGU Teaching Center
+# BGU Teaching Center · היחידה לקידום איכות ההוראה והלמידה
 
-The Unit for the Advancement of Teaching Quality at Ben-Gurion University of the Negev
-supports faculty and students across the university's courses.
+**Advancement of Teaching and Learning Quality Unit, Ben-Gurion University of the Negev**
 
-This organization hosts the academic, non-commercial tools and materials we build for teaching and learning:
+היחידה מלווה מרצים, מתרגלים וסטודנטים בכל קורסי האוניברסיטה. כאן נמצאים הכלים והחומרים שאנחנו בונים להוראה וללמידה: אקדמיים, ללא מטרות רווח, ורבים מהם פתוחים לשימוש חוזר.
 
-- **Course books**: open textbooks written with course lecturers, used by students in their courses.
-- **Practice exam banks**: past exam questions with worked solutions, organized by topic for student practice.
-- **Learning tools for students**: course-based practice and feedback tools that help students work through
-  exercises and get guidance in their own courses.
-- **Faculty development**: materials for teaching workshops for lecturers and teaching assistants.
+## 🧰 לשימוש חוזר – גם מחוץ לבן-גוריון
 
-Everything here serves teaching and learning at the university. Nothing is sold, and the work is not for profit.
+| | | |
+|---|---|---|
+| **[ai-workshop-template](https://github.com/BGUTeachingCenter/ai-workshop-template)** | תבנית של סדנת "מהצורך לכלי" (Vibe Coding בהוראה) ליועצים פדגוגיים: האתר, הסברים להתאמה ומדריך לחיבור בסיס נתונים | CC BY 4.0 |
+| **[course-ai-kit](https://github.com/BGUTeachingCenter/course-ai-kit)** | ערכת עוזר הוראה למרצים: הגדרות לכלי AI לבניית בחנים, לומדות, סימולציות, משחקים ומצגות | CC BY 4.0 |
+| **[Workshop](https://github.com/BGUTeachingCenter/Workshop)** | סביבת הלמידה של הסדנה, כפי שהיא רצה אצלנו | CC BY 4.0 |
+
+## 📚 מה עוד יש כאן
+- **ספרי קורס**: ספרים פתוחים שנכתבים עם מרצי הקורסים, עם שאלות לבדיקה עצמית וסימולציות.
+- **מאגרי מבחני עבר**: שאלות מבחינות קודמות עם פתרונות מלאים, לפי נושאים, לתרגול עצמי.
+- **כלי למידה לסטודנטים**: תרגול ומשוב בתוך הקורסים שלהם.
+- **פיתוח סגל**: חומרים לסדנאות הוראה למרצים ולמתרגלים.
+- **[ניוזלטר היחידה](https://github.com/BGUTeachingCenter/newsletter)**
+
+🌐 האתר שלנו: [teachingcenter.bgu.ac.il](https://teachingcenter.bgu.ac.il/)
+
+## שימוש חוזר וקרדיט
+מה שמסומן CC BY 4.0 מותר להשתמש בו, להתאים ולהפיץ, בתנאי שנותנים קרדיט ומציינים שינויים. נוסח הקרדיט מופיע בקובץ `NOTICE` של כל ריפו.
+
+---
+
+*The Advancement of Teaching and Learning Quality Unit at Ben-Gurion University of the Negev supports faculty and students across the university. This organization hosts the academic, non-commercial tools we build for teaching and learning: course books, practice exam banks, learning tools for students, and faculty development materials. Templates marked CC BY 4.0 are free to reuse and adapt with attribution.*
